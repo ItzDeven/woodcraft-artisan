@@ -13,10 +13,10 @@
       <nav>
         <div class="logo">Woodcraft</div>
         <ul class="nav-links">
-          <li><a href="#collections">Collections</a></li>
-          <li><a href="#process">Our Process</a></li>
-          <li><a href="#about">About Us</a></li>
-          <li><a href="#contact">Contact</a></li>
+          <li><a href="#collections" class="nav-link">Collections</a></li>
+          <li><a href="#process" class="nav-link">Our Process</a></li>
+          <li><a href="#about" class="nav-link">About Us</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
         </ul>
       </nav>
     </div>
@@ -29,7 +29,7 @@
     </section>
 
     <section id="collections" class="container">
-      <div class="expandable-section" data-id="coll1">
+      <div class="expandable-section">
         <div class="expandable-header">
           <h2>Curated Collections</h2>
           <svg class="expandable-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
@@ -39,7 +39,7 @@
         </div>
       </div>
 
-      <div class="expandable-section" data-id="coll2">
+      <div class="expandable-section">
         <div class="expandable-header">
           <h2>The Artisan Process</h2>
           <svg class="expandable-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
@@ -49,7 +49,7 @@
         </div>
       </div>
 
-      <div class="expandable-section" data-id="coll3">
+      <div class="expandable-section">
         <div class="expandable-header">
           <h2>Custom Commissions</h2>
           <svg class="expandable-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
@@ -61,6 +61,7 @@
     </section>
 
     <section id="products" class="container">
+      <h2 style="font-size: 2.5rem; margin-bottom: 1rem;">Featured Pieces</h2>
       <div class="product-grid">
         <div class="product-card">
           <div class="product-image"></div>
@@ -96,7 +97,7 @@
         const section = header.parentElement;
         const isActive = section.classList.contains('active');
         
-        // Close all other sections (optional, remove if you want multiple open)
+        // Close all other sections to create an accordion effect
         document.querySelectorAll('.expandable-section').forEach(s => s.classList.remove('active'));
         
         if (!isActive) {
