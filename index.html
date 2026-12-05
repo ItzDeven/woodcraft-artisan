@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Woodcraft Artisan | Handcrafted Excellence</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo">Woodcraft</div>
+        <ul class="nav-links">
+          <li><a href="#collections">Collections</a></li>
+          <li><a href="#process">Our Process</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <h1>Timeless Artistry, <br>Carved in Wood.</h1>
+      <p>Exquisite, handcrafted woodworking pieces designed to last generations.</p>
+    </section>
+
+    <section id="collections" class="container">
+      <div class="expandable-section" data-id="coll1">
+        <div class="expandable-header">
+          <h2>Curated Collections</h2>
+          <svg class="expandable-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+        </div>
+        <div class="expandable-content">
+          <p>Explore our diverse range of handcrafted items, from minimalist kitchenware to statement furniture pieces.</p>
+        </div>
+      </div>
+
+      <div class="expandable-section" data-id="coll2">
+        <div class="expandable-header">
+          <h2>The Artisan Process</h2>
+          <svg class="expandable-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+        </div>
+        <div class="expandable-content">
+          <p>Every piece begins with ethically sourced timber, meticulously selected for grain and character. We use traditional joinery techniques combined with modern precision.</p>
+        </div>
+      </div>
+
+      <div class="expandable-section" data-id="coll3">
+        <div class="expandable-header">
+          <h2>Custom Commissions</h2>
+          <svg class="expandable-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+        </div>
+        <div class="expandable-content">
+          <p>Have a specific vision? We specialize in bespoke woodworking, working closely with you to bring your unique designs to life.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="products" class="container">
+      <div class="product-grid">
+        <div class="product-card">
+          <div class="product-image"></div>
+          <h3>Walnut Serving Board</h3>
+          <p>Hand-finished with organic beeswax.</p>
+          <span class="price">$85.00</span>
+        </div>
+        <div class="product-card">
+          <div class="product-image"></div>
+          <h3>Oak Minimalist Chair</h3>
+          <p>Sustainably sourced white oak.</p>
+          <span class="price">$320.00</span>
+        </div>
+        <div class="product-card">
+          <div class="product-image"></div>
+          <h3>Cedar Spice Box</h3>
+          <p>Aromatic and perfectly segmented.</p>
+          <span class="price">$45.00</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Woodcraft Artisan. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.expandable-header').forEach(header => {
+      header.addEventListener('click', () => {
+        const section = header.parentElement;
+        const isActive = section.classList.contains('active');
+        
+        // Close all other sections (optional, remove if you want multiple open)
+        document.querySelectorAll('.expandable-section').forEach(s => s.classList.remove('active'));
+        
+        if (!isActive) {
+          section.classList.add('active');
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
